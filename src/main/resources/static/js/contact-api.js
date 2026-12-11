@@ -8,6 +8,8 @@ document.addEventListener("DOMContentLoaded", () => {
         const payload = {
             name: data.name,
             email: data.email,
+			address:data.address,
+			contact:data.contact,
             company: data.company || "",
             interest: data.interest || "",
             message: data.message
